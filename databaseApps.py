@@ -3,7 +3,7 @@ import psycopg2
 # Database connection
 def get_connection():
     return psycopg2.connect(
-        dbname="studentdb_demo",
+        dbname="studentdb",
         user="postgres",
         password="Student2000",
         host="localhost",
@@ -92,4 +92,5 @@ if __name__ == "__main__":
             break
 
         else:
+
             print("Invalid choice, try again.")
